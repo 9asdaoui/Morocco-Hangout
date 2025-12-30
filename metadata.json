@@ -1,0 +1,8 @@
+{
+  "name": "Morocco Hangout",
+  "description": "A modern social platform for connecting, chatting, and finding matches with AI-powered icebreakers.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
