@@ -42,7 +42,7 @@ export const Notifications: React.FC = () => {
   };
 
   return (
-    <div className="h-full overflow-y-auto custom-scrollbar p-4 md:p-8 animate-fade-in max-w-2xl mx-auto">
+    <div className="h-full overflow-y-auto custom-scrollbar p-4 md:p-8 pb-28 md:pb-8 animate-fade-in max-w-2xl mx-auto">
       <div className="flex justify-between items-center mb-6">
         <h2 className="text-2xl font-bold text-gray-900 dark:text-white">Notifications</h2>
         <button 

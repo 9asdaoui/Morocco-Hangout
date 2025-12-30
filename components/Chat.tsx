@@ -220,13 +220,13 @@ export const Chat: React.FC = () => {
             </div>
 
             {/* Input */}
-            <div className="p-4 md:p-6 bg-white/40 dark:bg-black/20 backdrop-blur-md">
+            <div className="p-4 md:p-6 pb-28 md:pb-6 bg-white/40 dark:bg-black/20 backdrop-blur-md border-t border-white/10 transition-all">
                <form onSubmit={handleSendMessage} className="relative flex items-center gap-3 max-w-4xl mx-auto">
                  <button
                     type="button"
                     onClick={handleIcebreaker}
                     disabled={isGeneratingIcebreaker}
-                    className={`p-3 rounded-xl transition-all duration-300 border border-purple-200 dark:border-purple-800 shadow-sm
+                    className={`p-3 rounded-xl transition-all duration-300 border border-purple-200 dark:border-purple-800 shadow-sm flex-shrink-0
                       ${isGeneratingIcebreaker 
                         ? 'bg-purple-100 dark:bg-purple-900/30 text-purple-500 animate-pulse' 
                         : 'bg-white/80 dark:bg-gray-800/50 text-purple-600 hover:scale-105 hover:shadow-purple-500/20'}`}
@@ -241,14 +241,17 @@ export const Chat: React.FC = () => {
                       value={inputText}
                       onChange={(e) => setInputText(e.target.value)}
                       placeholder="Type a message..."
-                      className="w-full pl-5 pr-12 py-3.5 rounded-xl bg-white/80 dark:bg-gray-800/50 border border-transparent focus:border-teal-500/30 focus:bg-white dark:focus:bg-gray-800 outline-none transition-all shadow-sm focus:shadow-lg focus:shadow-teal-500/10 text-gray-800 dark:text-gray-100 placeholder-gray-400"
+                      className="w-full pl-5 pr-14 py-4 rounded-2xl bg-white/80 dark:bg-gray-800/50 border border-transparent focus:border-teal-500/30 focus:bg-white dark:focus:bg-gray-800 outline-none transition-all shadow-sm focus:shadow-lg focus:shadow-teal-500/10 text-gray-800 dark:text-gray-100 placeholder-gray-400 text-base"
                     />
-                    <Button 
-                      type="submit" 
-                      className="absolute right-1.5 top-1.5 bottom-1.5 !px-3 !py-0 rounded-lg !bg-teal-500 hover:!bg-teal-600 shadow-none"
-                    >
-                      <Send size={18} className="text-white" />
-                    </Button>
+                    <div className="absolute right-2 top-1/2 -translate-y-1/2">
+                        <Button 
+                          type="submit" 
+                          size="sm"
+                          className="!h-10 !w-10 !p-0 rounded-xl !bg-teal-500 hover:!bg-teal-600 shadow-md flex items-center justify-center"
+                        >
+                          <Send size={18} className="text-white ml-0.5" />
+                        </Button>
+                    </div>
                   </div>
                </form>
             </div>

@@ -53,7 +53,7 @@ export const Home: React.FC = () => {
   }
 
   return (
-    <div className="h-full overflow-y-auto custom-scrollbar p-4 md:p-8 animate-fade-in pb-20 md:pb-8 relative">
+    <div className="h-full overflow-y-auto custom-scrollbar p-4 md:p-8 pb-28 md:pb-8 animate-fade-in relative">
       <div className="max-w-xl mx-auto space-y-8">
         {/* Create Post Widget */}
         <div className="glass-panel p-4 rounded-2xl flex gap-4 items-center">
